@@ -86,7 +86,8 @@ python main.py
 
 ## 📸 Screenshots
 
-(Add your game screenshots here)
+<img width="1252" height="1040" alt="image" src="https://github.com/user-attachments/assets/7f99f898-6854-4def-b5b3-f522d4deb085" />
+
 
 ## 🚀 Future Improvements
 
